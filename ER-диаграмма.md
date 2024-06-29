@@ -1,1 +1,1 @@
-![image](https://github.com/GRANDIKY/AutoParts_Catalog/assets/86950355/7928ad73-e291-4c1b-99f1-750fa4bf6966)
+![ucheb_praktik_diagramm_er drawio](https://github.com/GRANDIKY/AutoParts_Catalog/assets/86950355/67665576-40ba-43ce-9b55-d885b45278c6)
